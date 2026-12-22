@@ -1,8 +1,28 @@
-# Outras pastas temporárias
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Ambientes virtuais
+.venv/
+venv/
+env/
+
+# Pacotes gerados
+*.zip
+
+# Arquivos temporários
 tmp/
 output/
-__pycache__
-
-# Outros
 .build_hash
 *.bak
+*.tmp
+
+# Editores e sistemas operacionais
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
