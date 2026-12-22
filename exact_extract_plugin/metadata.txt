@@ -1,0 +1,8 @@
+[general]
+name=Exact Extract Zonal
+qgisMinimumVersion=4.2
+description=Estatísticas zonais de alta performance usando exactextract.
+about=Calcula estatísticas zonais com exactextract. Requer exactextract 0.3.0 ou superior e pandas no ambiente Python do QGIS 4.2; o plugin oferece instalação assistida dessas dependências.
+version=2.0.0
+author=Exact Extract Plugin
+category=Raster
