@@ -111,4 +111,4 @@ Relate erros ou sugira melhorias na aba [Issues](https://github.com/hugopl1991/Q
 
 Copyright (C) 2026 Hugo Pereira Lima
 
-Distribuído sob a GNU General Public License v3.0 ou posterior. Consulte o arquivo [LICENSE](exact_extract_plugin/LICENSE).
+Distribuído sob a GNU General Public License v3.0 ou posterior. Consulte o arquivo [LICENSE](LICENSE).
