@@ -2,15 +2,24 @@
 name=Exact Extract Zonal
 qgisMinimumVersion=4.2
 description=Fast zonal statistics for polygon layers using the exactextract library.
-about=Calculates zonal statistics of a raster for each polygon of a vector layer using the exactextract library, which accounts for the fraction of each pixel covered by the polygon. Supported statistics: mean, sum, count, min, max, median, mode, standard deviation and variance. Handles layers in different coordinate reference systems and processes features in batches to limit memory use. Requires exactextract 0.3.0 or higher and pandas in the QGIS Python environment; the plugin offers assisted installation of these dependencies.
-version=2.0.0
+about=Calculates zonal statistics of a raster for each polygon of a vector layer using the exactextract library, which accounts for the fraction of each pixel covered by the polygon. Supported statistics: mean, sum, count, min, max, median, mode, minority, variety, standard deviation and variance. Supports one or more raster bands per run. Handles layers in different coordinate reference systems and processes features in batches to limit memory use. Requires exactextract 0.3.0 or higher in the QGIS Python environment; the plugin offers assisted installation of this dependency.
+version=1.1.1
 author=Hugo Pereira Lima
 email=lima-hugo@hotmail.com
 repository=https://github.com/hugopl1991/QGIS_Plugin_ExactExtract
 tracker=https://github.com/hugopl1991/QGIS_Plugin_ExactExtract/issues
 homepage=https://github.com/hugopl1991/QGIS_Plugin_ExactExtract
 category=Raster
+icon=icon.svg
+hasProcessingProvider=yes
 tags=zonal statistics,raster,vector,exactextract,processing,remote sensing
 experimental=False
 deprecated=False
-changelog=2.0.0: Processing algorithm with batch processing, automatic reprojection to the raster CRS and assisted dependency installation.
+changelog=1.1.1: Fixes null statistics on multiband rasters and adds band selection.
+    Honours nodata values set in the raster layer properties.
+    Keeps features without geometry in the output.
+    Makes the algorithm available in qgis_process.
+    Adds a statistics picker, field prefix, minority and variety.
+    Removes the pandas dependency and speeds up processing.
+    Finds exactextract in the user site-packages folder without restarting and reports the actual loading error.
+    1.0.0: Processing algorithm with batch processing, automatic reprojection to the raster CRS and assisted dependency installation.

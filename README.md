@@ -80,3 +80,10 @@ calculados não podem coincidir com campos já existentes na camada vetorial.
 Execute o QGIS com o diretório do plugin disponível na pasta de complementos
 para testar alterações. Antes de gerar um novo pacote, remova arquivos
 `__pycache__` e `.pyc` para evitar que artefatos locais sejam incluídos.
+
+## Licença
+
+Copyright (C) 2026 Hugo Pereira Lima
+
+Distribuído sob a GNU General Public License v3.0 ou posterior. Consulte o
+arquivo [LICENSE](exact_extract_plugin/LICENSE).
